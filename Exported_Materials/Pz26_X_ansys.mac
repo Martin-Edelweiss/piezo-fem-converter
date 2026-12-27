@@ -1,0 +1,27 @@
+/com  Pz26    X-polarized
+
+/com  Stiffness
+TB,   ANEL,   2,     1,     0
+TBDATA,  1,  1.2333E+11, 1.0052E+11, 1.0052E+11
+TBDATA,  7,  1.6855E+11, 1.1091E+11
+TBDATA, 12,  1.6855E+11
+TBDATA, 16,  3.0120E+10
+TBDATA, 19,  2.8818E+10
+TBDATA, 21,  3.0120E+10
+
+/com  Piezo matrix
+TB,   PIEZ,   2
+TBDATA,  1,  14.7202
+TBDATA,  4,  -2.8003
+TBDATA,  7,  -2.8003
+TBDATA, 11,  9.8494
+TBDATA, 18,  9.8494
+
+/com  Permittivity
+EMUNIT, EPZRO, 8.85E-12
+MP,   PERX,   2,   704
+MP,   PERY,   2,   826
+MP,   PERZ,   2,   826
+
+/com  Density
+MP,   DENS,   2,   7700

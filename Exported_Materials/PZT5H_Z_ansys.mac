@@ -1,0 +1,27 @@
+/com  PZT-5H    Z-polarized
+
+/com  Stiffness
+TB,   ANEL,   1,     1,     0
+TBDATA,  1,  1.2720E+11, 8.0212E+10, 8.4670E+10
+TBDATA,  7,  1.2720E+11, 8.4670E+10
+TBDATA, 12,  1.1744E+11
+TBDATA, 16,  2.3474E+10
+TBDATA, 19,  2.2989E+10
+TBDATA, 21,  2.2989E+10
+
+/com  Piezo matrix
+TB,   PIEZ,   1
+TBDATA,  3,  -6.6228
+TBDATA,  6,  -6.6228
+TBDATA,  9,  23.2403
+TBDATA, 14,  17.0345
+TBDATA, 16,  17.0345
+
+/com  Permittivity
+EMUNIT, EPZRO, 8.85E-12
+MP,   PERX,   1,   1704
+MP,   PERY,   1,   1704
+MP,   PERZ,   1,   1434
+
+/com  Density
+MP,   DENS,   1,   7500
